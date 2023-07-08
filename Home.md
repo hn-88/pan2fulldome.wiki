@@ -13,6 +13,8 @@ https://commons.wikimedia.org/wiki/Category:360%C2%B0_panoramas
 
 https://srisathyasaispacetheatre.blogspot.com/2022/12/panoramic-views-prasanthi-nilayam.html
 
+https://blogs.ntu.edu.sg/openimagecollections/project_tag/landscapes-environments/
+
 Enhancements would be 
 1. fill the "sky" with gradient to darker colour, 
 2. fade left and right edges to darker colour if original pan is not 360 degrees
