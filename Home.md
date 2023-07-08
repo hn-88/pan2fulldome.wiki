@@ -2,6 +2,10 @@
 ## Algorithm
 Ver1.0 - use the "convert to polar coordinates" technique as in https://hnsws.blogspot.com/2011/08/viewing-panoramas-on-fulldome-simple.html
 
+## References
+On creating gradients and fades in OpenCV - 
+
+https://stackoverflow.com/questions/58444510/creating-a-linear-gradient-mask-using-opencv-or
 
 Enhancements would be 
 1. fill the "sky" with gradient to darker colour, 
