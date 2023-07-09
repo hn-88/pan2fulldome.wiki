@@ -15,6 +15,10 @@ https://srisathyasaispacetheatre.blogspot.com/2022/12/panoramic-views-prasanthi-
 
 https://blogs.ntu.edu.sg/openimagecollections/project_tag/landscapes-environments/
 
+via https://bard.google.com
+
+https://www.rawpixel.com/search?page=1&similar=3311325&sort=curated&topic_group=_topics
+
 Enhancements would be 
 1. fill the "sky" with gradient to darker colour, 
 2. fade left and right edges to darker colour if original pan is not 360 degrees
