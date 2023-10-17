@@ -1,6 +1,8 @@
 # Documentation
 ## Algorithm
-Ver1.0 - use the "convert to polar coordinates" technique as in https://hnsws.blogspot.com/2011/08/viewing-panoramas-on-fulldome-simple.html
+Ver0.1 - use the "convert to polar coordinates" technique as in https://hnsws.blogspot.com/2011/08/viewing-panoramas-on-fulldome-simple.html
+
+Ver0.2 - use the "equirect to fulldome" technique as in OCVWarp - https://github.com/hn-88/OCVWarp
 
 ## References
 On creating gradients and fades in OpenCV - 
