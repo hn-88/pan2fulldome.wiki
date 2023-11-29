@@ -4,6 +4,8 @@ Ver0.1 - use the "convert to polar coordinates" technique as in https://hnsws.bl
 
 Ver0.2 - use the "equirect to fulldome" technique as in OCVWarp - https://github.com/hn-88/OCVWarp
 
+Ver1.0 - also uses the "equirect to fulldome" technique as above.
+
 ## References
 On creating gradients and fades in OpenCV - 
 
